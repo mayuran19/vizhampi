@@ -1,7 +1,3 @@
---liquibase formatted sql
-
---changeset vizhampi:003-history-tables
-
 -- Create app_user history table
 CREATE TABLE app_user_history (
     id UUID,

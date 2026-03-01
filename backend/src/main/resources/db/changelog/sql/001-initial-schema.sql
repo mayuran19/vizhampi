@@ -1,7 +1,3 @@
---liquibase formatted sql
-
---changeset vizhampi:001-initial-schema
-
 -- Create user table
 CREATE TABLE app_user (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),

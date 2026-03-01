@@ -1,7 +1,3 @@
---liquibase formatted sql
-
---changeset vizhampi:002-audit-triggers
-
 -- Function to update audit columns on INSERT
 CREATE OR REPLACE FUNCTION update_audit_columns_insert()
 RETURNS TRIGGER AS $$
